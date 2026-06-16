@@ -1,0 +1,36 @@
+Programming Assignment 3: Autocomplete
+
+
+Answer these questions after you implement your solution.
+
+
+/* *****************************************************************************
+ * What is your assessment of the assignment? Was it helpful? Was it fun?
+ * Give it a grade from 1 (bad) to 5 (good)
+ **************************************************************************** */
+
+Definitely the hardest assignment in the class yet. The Comparable and 
+Comparator syntax/implementation was a little abstract to me, so I spent 
+a long time trying to figure that out. This was the only really tricky 
+part--most of the assignment depended on being able to write the comparisons 
+very well. The logic behind the algorithms was fair-game and pretty fun. It was
+a good assignment, and I'm glad we get a chance to discuss it during the 
+one-on-one because that's a great way to solidify the harder concepts, at least
+for me.
+
+
+/* *****************************************************************************
+ * How did you use AI to complete this assignment? Remember that AI isn't
+ * banned, it's only discouraged, so we won't penalize you in any way for
+ * any kind of AI usage.
+ **************************************************************************** */
+
+I didn't use it.
+
+/* *****************************************************************************
+ *  List any other comments here. Feel free to provide any feedback   
+ *  on how much you learned from doing the assignment, and whether    
+ *  you enjoyed doing it.                                             
+ **************************************************************************** */
+I found the Oracle to be very helpful for random stuff about comparing and 
+implementing them in tandem with Arrays.sort. This should be advertised more.
